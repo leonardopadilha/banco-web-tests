@@ -1,0 +1,26 @@
+{
+  "valido": {
+    "usuario": "leonardo.padilha",
+    "senha": "123456"
+  },
+  "juniorLima": {
+    "usuario": "junior.lima",
+    "senha": "123456"
+  },
+  "senhaIncorreta": {
+    "usuario": "leonardo.padilha",
+    "senha": "senhaErrada"
+  },
+  "usuarioInexistente": {
+    "usuario": "usuario.inexistente",
+    "senha": "123456"
+  },
+  "usuarioESenhaInvalidos": {
+    "usuario": "usuario.inexistente",
+    "senha": "senhaErrada"
+  },
+  "apenasEspacos": {
+    "usuario": "   ",
+    "senha": "   "
+  }
+}
